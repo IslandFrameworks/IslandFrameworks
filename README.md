@@ -19,7 +19,7 @@ I develop research-driven software at the intersection of mathematical reasoning
 
 ## Explore the public work
 
-- **[ANY: A relational methodology](https://zenodo.org/records/25371589)** — Research preprint and documentation.
+- **[ANY: A relational methodology](https://zenodo.org/records/25371589)** — Research preprint and documentation. See the [ANY mathematical research methodology](https://udxos.com/research) for the publication history and reproducible research method.
 - **[ANY discovery loop](https://github.com/IslandFrameworks/any-discovery-loop)** — Public source snapshot of the research workflow, with an archived proposal, audit, revision and offline mathematical verification example.
 
 Some ongoing implementations and research records remain private while they are being developed, evaluated or prepared for release. The public artifacts above are the starting point for independent examination.
