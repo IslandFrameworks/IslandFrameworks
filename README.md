@@ -22,6 +22,9 @@ I develop research-driven software at the intersection of mathematical reasoning
 Our occasional research newsletter follows questions beyond our day-to-day software work.
 
 - **[Offbrand Research Notes 001 — The Price of Enough](https://github.com/IslandFrameworks/IslandFrameworks/blob/main/offbrand/001-the-price-of-enough.md)** — Can an economy produce enough while households still go short? A simulation of affordability and access.
+
+## Explore the public work
+
 - **[ANY: A relational methodology](https://zenodo.org/records/25371589)** — Research preprint and documentation. See the [ANY mathematical research methodology](https://udxos.com/research) for the publication history and reproducible research method.
 - **[ANY discovery loop](https://github.com/IslandFrameworks/any-discovery-loop)** — Public source snapshot of the research workflow, with an archived proposal, audit, revision and offline mathematical verification example.
 
