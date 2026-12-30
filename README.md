@@ -17,7 +17,9 @@ I develop research-driven software at the intersection of mathematical reasoning
 | **ANYNet** | Experimental CPU-based AI architecture, structured reasoning and evaluation. |
 | **Synapse / UDX-OS** | Agent orchestration, deterministic execution, convergence, invariants and reliability testing. |
 
-## Explore the public work
+## [Offbrand](https://github.com/IslandFrameworks/IslandFrameworks/tree/main/offbrand)
+
+Our occasional research newsletter follows questions beyond our day-to-day software work.
 
 - **[Offbrand Research Notes 001 — The Price of Enough](https://github.com/IslandFrameworks/IslandFrameworks/blob/main/offbrand/001-the-price-of-enough.md)** — Can an economy produce enough while households still go short? A simulation of affordability and access.
 - **[ANY: A relational methodology](https://zenodo.org/records/25371589)** — Research preprint and documentation. See the [ANY mathematical research methodology](https://udxos.com/research) for the publication history and reproducible research method.
